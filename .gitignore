@@ -1,0 +1,23 @@
+# Python virtual environments & bytecode
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Local secrets & browser cookies
+cookies.txt
+.env
+.env.*
+
+# Logs & temporary files
+*.log
+*.part
+*.ytdl
+framegrab_*
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
